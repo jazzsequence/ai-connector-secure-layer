@@ -2,7 +2,7 @@
 Contributors: jazzs3quence
 Tags: ai, llm, api-key, security, pantheon
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 1.1.0
 License: MIT
